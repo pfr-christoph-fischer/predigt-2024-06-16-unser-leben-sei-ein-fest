@@ -10,9 +10,9 @@ series: Trinitatiszeit 2024
 summary: "Wo Gott einem Menschen ganz nahe kommt, da gibt es Grund zur Freude--ein ganzes Leben wird zum Fest. Jeden Tag neu ein Anlass zum Feiern! Nur leider kann die Freude daran auch verlorengehen. Ob man sie wiederfinden kann?"
 source: pfarrplaner
 source_id: "82@planer.pfarr.tools"
-cover: cover.
+cover: unser-leben-sei-ein-fest.jpg
 cover_alt: "Titelbild zur Predigt \"Unser Leben sei ein Fest!\"."
-audio: audio.mp3
+audio: unser-leben-sei-ein-fest.mp3
 audio_duration: "12:36"
 legacy_id: 447
 events:
